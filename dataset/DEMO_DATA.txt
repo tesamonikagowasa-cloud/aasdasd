@@ -1,0 +1,2 @@
+Dataset pada folder ini adalah DATA DEMO sintetis.
+Ganti email_dataset.csv dengan DATA PENELITIAN Anda, lalu hapus file ini.
